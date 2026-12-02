@@ -1,0 +1,22 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="VEHICLE_START" android:enabled="true" android:icon="@mipmap/ic_cmd_vehicle_start" android:shortcutShortLabel="@string/sc_vehicle_start">
+        <intent android:action="com.kikni.mpremote.RUN" android:targetPackage="com.kikni.mpremote" android:targetClass="com.kikni.mpremote.CommandActivity">
+            <extra android:name="cmd" android:value="VEHICLE_START" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="VEHICLE_STOP" android:enabled="true" android:icon="@mipmap/ic_cmd_vehicle_stop" android:shortcutShortLabel="@string/sc_vehicle_stop">
+        <intent android:action="com.kikni.mpremote.RUN" android:targetPackage="com.kikni.mpremote" android:targetClass="com.kikni.mpremote.CommandActivity">
+            <extra android:name="cmd" android:value="VEHICLE_STOP" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="DOOR_LOCK" android:enabled="true" android:icon="@mipmap/ic_cmd_door_lock" android:shortcutShortLabel="@string/sc_door_lock">
+        <intent android:action="com.kikni.mpremote.RUN" android:targetPackage="com.kikni.mpremote" android:targetClass="com.kikni.mpremote.CommandActivity">
+            <extra android:name="cmd" android:value="DOOR_LOCK" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="DOOR_UNLOCK" android:enabled="true" android:icon="@mipmap/ic_cmd_door_unlock" android:shortcutShortLabel="@string/sc_door_unlock">
+        <intent android:action="com.kikni.mpremote.RUN" android:targetPackage="com.kikni.mpremote" android:targetClass="com.kikni.mpremote.CommandActivity">
+            <extra android:name="cmd" android:value="DOOR_UNLOCK" />
+        </intent>
+    </shortcut>
+</shortcuts>

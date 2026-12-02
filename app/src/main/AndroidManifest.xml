@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <queries><package android:name="kr.co.gmone.multipack_connected_v2" /></queries>
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+        <activity android:name=".SetupActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".CommandActivity" android:exported="true" android:theme="@android:style/Theme.NoDisplay"
+            android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity="">
+            <intent-filter><action android:name="com.kikni.mpremote.RUN" /><category android:name="android.intent.category.DEFAULT" /></intent-filter>
+        </activity>
+        <activity-alias android:name=".r.VEHICLE_START" android:targetActivity=".CommandActivity" android:label="MP 시동켜기"
+            android:icon="@mipmap/ic_cmd_vehicle_start" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="VEHICLE_START" />
+        </activity-alias>
+        <activity-alias android:name=".r.VEHICLE_STOP" android:targetActivity=".CommandActivity" android:label="MP 시동끄기"
+            android:icon="@mipmap/ic_cmd_vehicle_stop" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="VEHICLE_STOP" />
+        </activity-alias>
+        <activity-alias android:name=".r.DOOR_LOCK" android:targetActivity=".CommandActivity" android:label="MP 도어잠금"
+            android:icon="@mipmap/ic_cmd_door_lock" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="DOOR_LOCK" />
+        </activity-alias>
+        <activity-alias android:name=".r.DOOR_UNLOCK" android:targetActivity=".CommandActivity" android:label="MP 잠금해제"
+            android:icon="@mipmap/ic_cmd_door_unlock" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="DOOR_UNLOCK" />
+        </activity-alias>
+        <activity-alias android:name=".r.WINDOW_CLOSE" android:targetActivity=".CommandActivity" android:label="MP 창문닫기"
+            android:icon="@mipmap/ic_cmd_window_close" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="WINDOW_CLOSE" />
+        </activity-alias>
+        <activity-alias android:name=".r.WINDOW_OPEN" android:targetActivity=".CommandActivity" android:label="MP 창문열기"
+            android:icon="@mipmap/ic_cmd_window_open" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="WINDOW_OPEN" />
+        </activity-alias>
+        <activity-alias android:name=".r.TRUNK_OPEN" android:targetActivity=".CommandActivity" android:label="MP 트렁크열기"
+            android:icon="@mipmap/ic_cmd_trunk_open" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="TRUNK_OPEN" />
+        </activity-alias>
+        <activity-alias android:name=".r.TRUNK_CLOSE" android:targetActivity=".CommandActivity" android:label="MP 트렁크닫기"
+            android:icon="@mipmap/ic_cmd_trunk_close" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="TRUNK_CLOSE" />
+        </activity-alias>
+        <activity-alias android:name=".r.PANIC" android:targetActivity=".CommandActivity" android:label="MP 경적"
+            android:icon="@mipmap/ic_cmd_panic" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="PANIC" />
+        </activity-alias>
+        <activity-alias android:name=".r.SUNROOF_CLOSE" android:targetActivity=".CommandActivity" android:label="MP 선루프닫기"
+            android:icon="@mipmap/ic_cmd_sunroof_close" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="SUNROOF_CLOSE" />
+        </activity-alias>
+        <activity-alias android:name=".r.SUNROOF_OPEN" android:targetActivity=".CommandActivity" android:label="MP 선루프열기"
+            android:icon="@mipmap/ic_cmd_sunroof_open" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="SUNROOF_OPEN" />
+        </activity-alias>
+        <activity-alias android:name=".r.SUNROOF_TILT" android:targetActivity=".CommandActivity" android:label="MP 선루프틸트"
+            android:icon="@mipmap/ic_cmd_sunroof_tilt" android:enabled="false" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <meta-data android:name="cmd" android:value="SUNROOF_TILT" />
+        </activity-alias>
+        <receiver android:name=".CarWidget" android:exported="false" android:label="멀티팩 리모컨">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" />
+        </receiver>
+        <service android:name=".NotifListener" android:exported="true" android:label="멀티팩 리모컨 상태 연동"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+    </application>
+</manifest>
